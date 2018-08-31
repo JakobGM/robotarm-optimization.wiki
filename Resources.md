@@ -1,1 +1,0 @@
-The report PDF can be found [here](files/report.pdf "report pdf").
